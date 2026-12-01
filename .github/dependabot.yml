@@ -15,7 +15,7 @@ updates:
       - "dependencies"
       - "java"
     commit-message:
-      prefix: "build(deps):"
+      prefix: "build"
       include: "scope"
     pull-request-branch-name:
       separator: "/"
@@ -39,4 +39,5 @@ updates:
       - "dependencies"
       - "github-actions"
     commit-message:
-      prefix: "ci(deps):"
+      prefix: "ci"
+      include: "scope"
